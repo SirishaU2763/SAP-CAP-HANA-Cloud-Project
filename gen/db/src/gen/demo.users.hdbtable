@@ -1,0 +1,5 @@
+COLUMN TABLE demo_users (
+  id INTEGER NOT NULL,
+  name NVARCHAR(5000),
+  PRIMARY KEY(id)
+)

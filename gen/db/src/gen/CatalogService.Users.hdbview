@@ -1,0 +1,4 @@
+VIEW CatalogService_Users AS SELECT
+  users_0.id,
+  users_0.name
+FROM demo_users AS users_0
